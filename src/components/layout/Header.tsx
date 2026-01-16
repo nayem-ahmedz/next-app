@@ -1,11 +1,13 @@
 import Link from "next/link";
+import NavLink from "../others/NavLink";
 
 export default function Header() {
     const navLinks = <>
-        <li> <Link href='/'>Home</Link> </li>
-        <li> <Link href='/about'>About</Link> </li>
-        <li> <Link href='/contact'>Contact</Link> </li>
-        <li> <Link href='/stories'>Stories</Link> </li>
+        <li> <NavLink href='/'>Home</NavLink> </li>
+        <li> <NavLink href='/about'>About</NavLink> </li>
+        <li> <NavLink href='/contact'>Contact</NavLink> </li>
+        <li> <NavLink href='/stories'>Stories</NavLink> </li>
+        <li> <NavLink href='/error'>Error</NavLink> </li>
     </>;
     return (
         <header>
