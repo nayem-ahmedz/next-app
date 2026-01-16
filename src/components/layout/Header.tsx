@@ -4,10 +4,10 @@ import NavLink from "../others/NavLink";
 export default function Header() {
     const navLinks = <>
         <li> <NavLink href='/'>Home</NavLink> </li>
+        <li> <NavLink href='/foods'>Foods</NavLink> </li>
+        <li> <NavLink href='/reviews'>Reveiws</NavLink> </li>
         <li> <NavLink href='/about'>About</NavLink> </li>
         <li> <NavLink href='/contact'>Contact</NavLink> </li>
-        <li> <NavLink href='/stories'>Stories</NavLink> </li>
-        <li> <NavLink href='/error'>Error</NavLink> </li>
     </>;
     return (
         <header>
@@ -25,7 +25,7 @@ export default function Header() {
                             }
                         </ul>
                     </div>
-                    <a className="btn btn-ghost text-xl">Dev Story</a>
+                    <a className="btn btn-ghost text-xl">Crazy Foods</a>
                 </div>
                 <div className="navbar-center hidden lg:flex">
                     <ul className="menu menu-horizontal px-1">
