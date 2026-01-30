@@ -1,14 +1,14 @@
-interface User{
+interface User {
   name: string;
   age: number;
   id: number;
 }
 export default function Home() {
-  const name : string = 'Nayem Ahmed';
-  const user : User = {
+  const name: string = 'Nayem Ahmed';
+  const user: User = {
     name: 'Nayem', age: 5, id: 1
   }
-  const handleClick = () : void  => {
+  const handleClick = (): void => {
     console.log('clicked');
   }
   return (

@@ -6,6 +6,7 @@ export default function Header() {
         <li> <NavLink href='/'>Home</NavLink> </li>
         <li> <NavLink href='/foods'>Foods</NavLink> </li>
         <li> <NavLink href='/reviews'>Reveiws</NavLink> </li>
+        <li> <NavLink href='/users'>Users</NavLink> </li>
         <li> <NavLink href='/about'>About</NavLink> </li>
         <li> <NavLink href='/contact'>Contact</NavLink> </li>
     </>;
