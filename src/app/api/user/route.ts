@@ -1,4 +1,4 @@
-import { connectDB } from "@/app/lib/db"
+import { connectDB } from "@/lib/db";
 import { revalidatePath } from "next/cache";
 
 const usersCol = connectDB('users');
